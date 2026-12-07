@@ -75,7 +75,7 @@ jobs:
             echo "cache-dependency-path=" >> "${GITHUB_OUTPUT}"
           fi
 
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         if: inputs.setup-go
         with:
           go-version-file: ${{ inputs.go-version-file }}
@@ -88,7 +88,7 @@ jobs:
       # even when the probe above found no lockfile, and the action fails with
       # `Dependencies lock file is not found` before the install step can report
       # which input to set.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: inputs.setup-node
         with:
           node-version: ${{ inputs.node-version }}
